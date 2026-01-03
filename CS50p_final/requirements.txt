@@ -1,0 +1,4 @@
+requests
+inflect
+tabulate
+beautifulsoup4

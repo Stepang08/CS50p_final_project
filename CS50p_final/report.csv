@@ -1,0 +1,5 @@
+word,synonyms,your answer,status
+fast (noun),"['abstinence', 'diet', 'fasting']",diet,correct
+hello (interjection),"['greetings', 'hi', 'howdy', 'welcome']",hi,correct
+new (adjective),"['advanced', 'brand-new', 'contemporary', 'current', 'different', 'late', 'modern', 'original', 'recent', 'state-of-the-art', 'strange', 'unfamiliar', 'unique', 'unusual', 'fresh', 'more', 'other', 'improved']",old,incorrect
+news (noun),"['account', 'information', 'intelligence', 'report', 'tidings', 'word', 'broadcast', 'bulletin', 'headlines', 'story']",tidings,correct
